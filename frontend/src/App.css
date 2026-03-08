@@ -1,0 +1,142 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+/* ===== Page Layout ===== */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* ===== Title ===== */
+h1 {
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #1f2937;
+}
+
+/* ===== Buttons ===== */
+button {
+  padding: 12px 20px;
+  margin: 8px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.step button {
+  background: #2563eb;
+  color: white;
+}
+
+.step button:hover {
+  background: #1e40af;
+}
+
+/* ===== Interview Section ===== */
+.interview {
+  margin-top: 20px;
+}
+
+/* ===== Video Styling ===== */
+video {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  border: 3px solid #2563eb;
+  margin-bottom: 20px;
+}
+
+/* ===== Question Box ===== */
+.interview h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  color: #111827;
+}
+
+/* ===== Location Text ===== */
+.interview p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 10px;
+}
+
+/* ===== Status Text ===== */
+.interview p:last-child {
+  margin-top: 15px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* ===== Summary Section ===== */
+.summary {
+  margin-top: 40px;
+  text-align: left;
+}
+
+.summary h2 {
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.summary div {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border-left: 4px solid #2563eb;
+}
+
+.summary strong {
+  color: #1f2937;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  video {
+    max-width: 100%;
+  }
+}
