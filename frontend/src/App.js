@@ -1,7 +1,7 @@
 import React, { useState, useRef } from "react";
 import "./App.css";
 
-const BASE = "http://127.0.0.1:8000";
+const BASE = "https://insurance-check.onrender.com";
 const WS_BASE = BASE.replace("http", "ws");
 
 export default function App() {
