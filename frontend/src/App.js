@@ -271,16 +271,17 @@ const getLocation = () =>
   return (
     <div className="page">
       <div className="container">
-        <h1>ClaimSure AI</h1>
+        <h1>Insurance Verification</h1>
+        {/* <h1>ClaimSure AI</h1> */}
 
         {step === "claim" && (
           <div className="step">
             <button onClick={() => { setClaimType("health"); setStep("language"); }}>
               Health Insurance
             </button>
-            <button onClick={() => { setClaimType("motor"); setStep("language"); }}>
+            {/* <button onClick={() => { setClaimType("motor"); setStep("language"); }}>
               Motor Insurance
-            </button>
+            </button> */}
           </div>
         )}
 
